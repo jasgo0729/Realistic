@@ -1,0 +1,9 @@
+name: Realistic
+version: '1.0'
+main: com.github.jasgo0729.realistic.Realistic
+api-version: '1.21'
+authors: [ jasgo0729 ]
+
+commands:
+  realistic:
+    description: "more realistic minecraft"
